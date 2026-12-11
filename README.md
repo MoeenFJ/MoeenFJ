@@ -19,4 +19,4 @@ I'm a Computer Architecture & Embedded Systems Engineer and M.Sc. student at the
 
 ---
 
-🌐 **Portfolio:** [moeenfj.github.io](https://moeenfj.github.io) · 💼 **LinkedIn:** [linkedin.com/in/moeenfj](https://linkedin.com/in/moeenfj) · 📫 **Email:** [moeenfarhadi@gmail.com](mailto:moeenfarhadi@gmail.com)
+🌐 **Portfolio:** [moeenfj.github.io](https://moeenfj.github.io)
