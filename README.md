@@ -7,8 +7,7 @@ I'm a Computer Architecture & Embedded Systems Engineer and M.Sc. student at the
 ### What I Do
 
 - **Researcher @ CAD Laboratory (UT)** — Working on RISC-V processors, FPU/SoC design, SystemC virtual platforms, and ML accelerators.
-- **Robotics & Embedded Control (ESLab / Startup)** — Mentoring in the robotics lab and co-founding a robotics venture focused on sports robotics and autonomous solar panel cleaning.
-- **Teaching Assistant** — TA & lab instructor across Digital Logic, FPGA Embedded Systems, ESL Design, and C++.
+- **Robotics & Embedded Control (ESLab / Startup)** — Mentoring in the robotics lab and co-founding a robotics venture focused on sports robotics.
 
 ---
 
